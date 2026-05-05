@@ -1,0 +1,11 @@
+{
+  "name": "@afg/types",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AFG Platform TypeScript Type Definitions",
+  "main": "./src/index.d.ts",
+  "types": "./src/index.d.ts",
+  "scripts": {
+    "lint": "eslint src --ext .d.ts"
+  }
+}
