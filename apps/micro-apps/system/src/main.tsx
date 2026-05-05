@@ -19,7 +19,7 @@ function render(props?: { container?: HTMLElement }) {
   );
 }
 
-function unmount() {
+function unmountRoot() {
   root?.unmount();
 }
 
@@ -34,7 +34,7 @@ export async function mount(props: any) {
 }
 
 export async function unmount() {
-  unmount();
+  unmountRoot();
 }
 
 export async function bootstrap() {}
