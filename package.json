@@ -1,0 +1,24 @@
+{
+  "name": "afg-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AFG Platform Frontend",
+  "scripts": {
+    "dev": "pnpm --filter @afg/admin dev",
+    "dev:all": "concurrently \"pnpm --filter @afg/admin dev\" \"pnpm --filter @afg/micro-system dev\"",
+    "build": "pnpm -r build",
+    "build:admin": "pnpm --filter @afg/admin build",
+    "build:micro": "pnpm --filter './apps/micro-apps/*' build",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "clean": "pnpm -r clean"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "packageManager": "pnpm@10.0.0"
+}
